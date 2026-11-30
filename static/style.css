@@ -1,0 +1,28 @@
+h1 {
+    background-color: rgb(165, 224, 106); 
+    color: #d60f9aea; 
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+    font-size: xx-large;
+}  
+h2{
+    background-color: rgb(83, 154, 13); 
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: medium; 
+
+} 
+body{
+    background-color: bisque;
+}
+ol {
+    background-color: rgb(201, 138, 92);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+ul {
+    background-color: rgb(201, 138, 92);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
